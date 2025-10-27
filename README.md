@@ -1,9 +1,21 @@
 # suru-wikidata
 
+Wikidata lexeme adapter for the "Great Finnish-Swedish Word List" by the Institute for the Languages of Finland. More on project at https://sv.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika/Suru. 
 
-Code related to project to improve on lexemes in Wikidata with data from "Great Finnish-Swedish word list" published by "Institute for the Languages of Finland". More on project at https://sv.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika/Suru. 
+The process is divided into seven scripts that goes from downloading the Suru XML files to creating lexemes in batches on Wikidata. 
 
-## Steps
+*The steps:*  
+
+1. Downloads Suru XML files
+2. Create overview of XML files
+3. Convert XML to xlsx
+4. Add word cateogry to xlsx
+5. Filters to subset
+6. Fetch existing Wikidata lexeme data
+7. Create Wikidata lexemes
+
+
+## Tutorial for doing the seven steps
 
 ### 1. Download XML files
 
